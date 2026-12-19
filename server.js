@@ -1,6 +1,6 @@
 const express = require("express");
 const path = require("path");
-const resume = require("./data/resume.json");
+const resume = require("../data/resume.json");
 
 const app = express();
 const PORT = process.env.PORT || 10000;
