@@ -1,0 +1,42 @@
+{
+  "personal": {
+    "name": "Anjali Patil",
+    "email": "anjaliumeshpatil@gmail.com",
+    "phone": "7058851689",
+    "location": "Mumbai, Maharashtra",
+    "summary": "Computer Science student interested in full-stack development."
+  },
+  "experience": [
+    {
+      "company": "Sanvi Academy",
+      "role": "Maths and History Teacher",
+      "duration": "2 years"
+    },
+    {
+      "company": "JTech Computer Education",
+      "role": "Programming Instructor",
+      "duration": "1.5 years"
+    }
+  ],
+  "education": [
+    {
+      "degree": "BSc Computer Science",
+      "status": "Currently pursuing TYCS",
+      "graduationYear": 2027
+    }
+  ],
+  "skills": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "React.js",
+    "Node.js",
+    "Python",
+    "Java",
+    "SQL",
+    "MongoDB",
+    "MySQL",
+    "Git",
+    "GitHub"
+  ]
+}
